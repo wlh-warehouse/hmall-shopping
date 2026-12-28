@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: pay-service
+  cloud:
+    nacos:
+      server-addr: 192.168.100.128:8848
+      config:
+        file-extension: yaml # 配置文件格式
+        shared-configs:
+          - dataId: shared-jdbc.yaml # 共享jdbc配置
+          - dataId: shared-log.yaml # 共享日志配置
+          - dataId: shared-swagger.yaml # 共享swagger配置
+          - dataId: shared-seata.yaml # 共享seata配置
+          - dataId: shared-mq.yaml # 共享mq配置
+  profiles:
+    active: dev
+
+

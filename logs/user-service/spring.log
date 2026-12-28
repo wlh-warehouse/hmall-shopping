@@ -1,0 +1,66 @@
+15:46:54:459  INFO 52204 --- [main] com.hmall.user.UserApplication           : Starting UserApplication using Java 11.0.33.1.30 on DESKTOP-KIS083V with PID 52204 (D:\dev\IDEA\Projects\hmall\user-service\target\classes started by ASUS in D:\dev\IDEA\Projects\hmall)
+15:46:54:462 DEBUG 52204 --- [main] com.hmall.user.UserApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+15:46:54:463  INFO 52204 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+15:46:55:142  INFO 52204 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b6a3cb26-2efc-35c7-9e13-7298cd1407d9
+15:46:55:533  INFO 52204 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+15:46:55:540  INFO 52204 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:46:55:540  INFO 52204 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+15:46:55:622  INFO 52204 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:46:55:622  INFO 52204 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1130 ms
+15:46:57:068  INFO 52204 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+15:46:57:339  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 8186928d-ec48-409e-a300-8faebaded4e3
+15:46:57:364  INFO 52204 --- [main] org.reflections.Reflections              : Reflections took 15 ms to scan 1 urls, producing 3 keys and 6 values 
+15:46:57:381  INFO 52204 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 4 keys and 9 values 
+15:46:57:388  INFO 52204 --- [main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 3 keys and 10 values 
+15:46:57:389  WARN 52204 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+15:46:57:393  INFO 52204 --- [main] org.reflections.Reflections              : Reflections took 3 ms to scan 1 urls, producing 1 keys and 5 values 
+15:46:57:398  INFO 52204 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 7 values 
+15:46:57:407  INFO 52204 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 2 keys and 8 values 
+15:46:57:409  WARN 52204 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+15:46:57:409  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] RpcClient init label, labels = {module=naming, source=sdk}
+15:46:57:410  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:46:57:410  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:46:57:410  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:46:57:411  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+15:46:58:276  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1798444019358_192.168.100.1_60104
+15:46:58:276  INFO 52204 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Notify connected event to listeners.
+15:46:58:277  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:46:58:277  INFO 52204 --- [main] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$899/0x000000080072fc40
+15:46:58:325  INFO 52204 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+15:46:58:331  INFO 52204 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 198.18.0.1:8084 register finished
+15:46:58:502  INFO 52204 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+15:46:58:504  INFO 52204 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+15:46:58:516  INFO 52204 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+15:46:58:586  INFO 52204 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 4.778 seconds (JVM running for 5.138)
+15:46:58:866  INFO 52204 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Receive server push request, request = NotifySubscriberRequest, requestId = 109
+15:46:58:877  INFO 52204 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [8186928d-ec48-409e-a300-8faebaded4e3] Ack server push request, request = NotifySubscriberRequest, requestId = 109
+16:31:09:569  INFO 52204 --- [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:31:09:570  INFO 52204 --- [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+16:31:09:572  INFO 52204 --- [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+16:31:09:659  INFO 52204 --- [http-nio-8084-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+16:31:09:779  INFO 52204 --- [http-nio-8084-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+16:31:09:782 DEBUG 52204 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectOne     : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE (username = ?)
+16:31:09:792 DEBUG 52204 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectOne     : ==> Parameters: Jack(String)
+16:31:09:804 DEBUG 52204 --- [http-nio-8084-exec-1] c.h.user.mapper.UserMapper.selectOne     : <==      Total: 1
+16:31:36:975 DEBUG 52204 --- [http-nio-8084-exec-2] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+16:31:36:975 DEBUG 52204 --- [http-nio-8084-exec-2] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+16:31:36:978 DEBUG 52204 --- [http-nio-8084-exec-2] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+16:31:47:451  INFO 52204 --- [http-nio-8084-exec-3] c.h.user.service.Impl.UserServiceImpl    : 开始扣款
+16:31:47:452 DEBUG 52204 --- [http-nio-8084-exec-3] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?
+16:31:47:453 DEBUG 52204 --- [http-nio-8084-exec-3] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)
+16:31:47:454 DEBUG 52204 --- [http-nio-8084-exec-3] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1
+16:31:47:505 DEBUG 52204 --- [http-nio-8084-exec-3] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - 525700 where id = ?
+16:31:47:505 DEBUG 52204 --- [http-nio-8084-exec-3] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 1(Long)
+16:31:47:507 DEBUG 52204 --- [http-nio-8084-exec-3] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1
+16:31:47:507  INFO 52204 --- [http-nio-8084-exec-3] c.h.user.service.Impl.UserServiceImpl    : 扣款成功
+16:32:33:803 DEBUG 52204 --- [http-nio-8084-exec-4] c.h.u.mapper.AddressMapper.selectList    : ==>  Preparing: SELECT id,user_id,province,city,town,mobile,street,contact,is_default,notes FROM address WHERE (user_id = ?)
+16:32:33:803 DEBUG 52204 --- [http-nio-8084-exec-4] c.h.u.mapper.AddressMapper.selectList    : ==> Parameters: 1(Long)
+16:32:33:805 DEBUG 52204 --- [http-nio-8084-exec-4] c.h.u.mapper.AddressMapper.selectList    : <==      Total: 4
+16:32:57:817  INFO 52204 --- [http-nio-8084-exec-6] c.h.user.service.Impl.UserServiceImpl    : 开始扣款
+16:32:57:818 DEBUG 52204 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.selectById    : ==>  Preparing: SELECT id,username,password,phone,create_time,update_time,status,balance FROM user WHERE id=?
+16:32:57:818 DEBUG 52204 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.selectById    : ==> Parameters: 1(Long)
+16:32:57:819 DEBUG 52204 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.selectById    : <==      Total: 1
+16:32:57:870 DEBUG 52204 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.updateMoney   : ==>  Preparing: update user set balance = balance - 95900 where id = ?
+16:32:57:870 DEBUG 52204 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.updateMoney   : ==> Parameters: 1(Long)
+16:32:57:873 DEBUG 52204 --- [http-nio-8084-exec-6] c.h.user.mapper.UserMapper.updateMoney   : <==    Updates: 1
+16:32:57:873  INFO 52204 --- [http-nio-8084-exec-6] c.h.user.service.Impl.UserServiceImpl    : 扣款成功

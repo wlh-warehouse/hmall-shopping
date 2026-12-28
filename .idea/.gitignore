@@ -1,0 +1,41 @@
+# IDEA 配置
+.idea/
+*.iml
+workspace.xml
+shelf/
+httpRequests/
+queries/
+dataSources/
+dataSources.local.xml
+
+# 编译输出
+**/target/
+*.class
+
+# 日志
+logs/
+*.log
+
+# 本地测试类（谨慎）
+# *Test.java 不推荐这么写！会把业务里合法带 Test 的类也忽略
+# 想要忽略测试，标准写法：
+**/src/test/
+
+# 本地环境配置（重点！不要把本地数据库、密钥提交）
+application-local.yml
+application-dev-local.yml
+*.local.yml
+
+# Maven 临时文件
+.mvn/wrapper/maven-wrapper.jar
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 运行时、临时文件
+*.tmp
+*.cache
+
+# 如果你用 docker，不要把本地 .env 密钥提交
+.env

@@ -1,0 +1,209 @@
+15:47:04:653  INFO 25372 --- [main] com.hmall.trade.TradeApplication         : The following 1 profile is active: "local"
+15:47:05:127  INFO 25372 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4753b8b4-8694-30a0-b2c1-1b0715c0795b
+15:47:05:161  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:161  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:163  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:176  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:178  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:179  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:179  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$513/0x000000080060c840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:179  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:180  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:182  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:183  INFO 25372 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+15:47:05:204  INFO 25372 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+15:47:05:206  INFO 25372 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+15:47:05:230  INFO 25372 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+15:47:05:256  INFO 25372 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+15:47:05:340  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 3fd0b211-fa81-4f97-ace4-0292f22ec45d
+15:47:05:340  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] RpcClient init label, labels = {module=naming, source=sdk}
+15:47:05:342  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:47:05:342  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:47:05:342  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:47:05:343  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+15:47:05:462  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1798444026601_192.168.100.1_59308
+15:47:05:463  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:47:05:463  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$416/0x00000008003edc40
+15:47:05:463  INFO 25372 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Notify connected event to listeners.
+15:47:05:486  INFO 25372 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
+15:47:05:592  INFO 25372 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.100.128:8099,msg:< RegisterTMRequest{applicationId='trade-service', transactionServiceGroup='hmall'} >
+15:47:05:749  INFO 25372 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xea1945a4, L:/192.168.100.1:59309 - R:/192.168.100.128:8099]
+15:47:05:752  INFO 25372 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 24 ms, version:1.5.2,role:TMROLE,channel:[id: 0xea1945a4, L:/192.168.100.1:59309 - R:/192.168.100.128:8099]
+15:47:05:752  INFO 25372 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[trade-service] txServiceGroup[hmall]
+15:47:05:756  INFO 25372 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+15:47:05:757  INFO 25372 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+15:47:05:760  INFO 25372 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+15:47:05:760  INFO 25372 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[trade-service] txServiceGroup[hmall]
+15:47:05:761  INFO 25372 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+15:47:05:762  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:801  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:803  INFO 25372 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+15:47:05:911  INFO 25372 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8085 (http)
+15:47:05:916  INFO 25372 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:47:05:916  INFO 25372 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+15:47:05:975  INFO 25372 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Receive server push request, request = NotifySubscriberRequest, requestId = 115
+15:47:05:980  INFO 25372 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [3fd0b211-fa81-4f97-ace4-0292f22ec45d] Ack server push request, request = NotifySubscriberRequest, requestId = 115
+15:47:05:994  INFO 25372 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:47:05:994  INFO 25372 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1332 ms
+15:47:06:084  INFO 25372 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+15:47:06:196  INFO 25372 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+15:47:06:332  INFO 25372 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+15:47:06:370  INFO 25372 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
+15:47:06:370  INFO 25372 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.100.128:3306/hm-trade
+15:47:06:371  INFO 25372 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.100.128:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.100.128:3306/hm-trade', applicationId='trade-service', transactionServiceGroup='hmall'} >
+15:47:06:376  INFO 25372 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xe02d23a5, L:/192.168.100.1:59313 - R:/192.168.100.128:8099]
+15:47:06:376  INFO 25372 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 4 ms, version:1.5.2,role:RMROLE,channel:[id: 0xe02d23a5, L:/192.168.100.1:59313 - R:/192.168.100.128:8099]
+15:47:06:798  INFO 25372 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+15:47:06:837  INFO 25372 --- [main] i.s.s.a.GlobalTransactionScanner         : Bean[com.hmall.trade.service.Impl.OrderServiceImpl$$EnhancerBySpringCGLIB$$445a1bd1] with name [orderServiceImpl] would use interceptor [io.seata.spring.annotation.GlobalTransactionalInterceptor]
+15:47:07:225  INFO 25372 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+15:47:07:500  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 26b51182-8e91-4029-88d8-83c8437d5ca0
+15:47:07:500  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] RpcClient init label, labels = {module=naming, source=sdk}
+15:47:07:500  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+15:47:07:500  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+15:47:07:500  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+15:47:07:500  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+15:47:07:632  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1798444028760_192.168.100.1_59323
+15:47:07:632  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+15:47:07:632  INFO 25372 --- [main] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$416/0x00000008003edc40
+15:47:07:632  INFO 25372 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Notify connected event to listeners.
+15:47:07:654  INFO 25372 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8085 (http) with context path ''
+15:47:07:659  INFO 25372 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP trade-service 198.18.0.1:8085 register finished
+15:47:07:803  INFO 25372 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+15:47:07:805  INFO 25372 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+15:47:07:816  INFO 25372 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+15:47:07:850  INFO 25372 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.100.128:5672]
+15:47:07:875  INFO 25372 --- [main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#4a5eb613:0/SimpleConnection@54af9cce [delegate=amqp://hmall@192.168.100.128:5672//hmall, localPort= 59326]
+15:47:07:914  INFO 25372 --- [main] com.hmall.trade.TradeApplication         : Started TradeApplication in 5.377 seconds (JVM running for 5.713)
+15:47:07:917  INFO 25372 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service, group=DEFAULT_GROUP
+15:47:07:917  INFO 25372 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service-local.yaml, group=DEFAULT_GROUP
+15:47:07:918  INFO 25372 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service.yaml, group=DEFAULT_GROUP
+15:47:08:171  INFO 25372 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Receive server push request, request = NotifySubscriberRequest, requestId = 116
+15:47:08:176  INFO 25372 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Ack server push request, request = NotifySubscriberRequest, requestId = 116
+16:31:41:647  INFO 25372 --- [http-nio-8085-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:31:41:647  INFO 25372 --- [http-nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+16:31:41:649  INFO 25372 --- [http-nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+16:31:41:681  INFO 25372 --- [http-nio-8085-exec-1] io.seata.tm.TransactionManagerHolder     : TransactionManager Singleton io.seata.tm.DefaultTransactionManager@20ee8a0c
+16:31:41:777  INFO 25372 --- [http-nio-8085-exec-1] i.seata.tm.api.DefaultGlobalTransaction  : Begin new global transaction [192.168.100.128:8099:36888305981378561]
+16:31:41:782 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] ---> GET http://item-service/items?ids=40305713537&ids=4026319&ids=100000003145 HTTP/1.1
+16:31:41:782 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] user-info: 1
+16:31:41:782 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] ---> END HTTP (0-byte body)
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] <--- HTTP/1.1 200 (105ms)
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] connection: keep-alive
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] content-type: application/json
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] date: Mon, 28 Dec 2026 08:31:41 GMT
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] keep-alive: timeout=60
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] transfer-encoding: chunked
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] 
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] [{"id":"4026319","name":"TCL 65A950C 65英寸32核人工智能 HDR曲面超薄4K电视金属机身（枪色）","price":394400,"stock":10000,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/5269/2/12146/122833/5bd2a509Ed9ba6c1f/6a50f35bfacecbc6.jpg!q70.jpg.webp","category":"曲面电视","brand":"TCL","spec":"{\"版本\": \"65英寸\"}","sold":0,"commentCount":0,"isAD":false,"status":1},{"id":"40305713537","name":"【官方正品 品牌直营】奥古狮登小白鞋女秋季透气2018新款百搭韩版休闲鞋运动鞋女鞋厚底板鞋女 浅蓝【厚底】 41","price":35400,"stock":10000,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/14147/34/2890/275451/5c225484Ebd346404/e61513be4639ee2e.jpg!q70.jpg.webp","category":"休闲鞋","brand":"奥古狮登","spec":"{\"颜色\": \"金色\", \"尺码\": \"41\"}","sold":0,"commentCount":0,"isAD":false,"status":1},{"id":"100000003145","name":"vivo X23 8GB+128GB 幻夜蓝 水滴屏全面屏 游戏手机 移动联通电信全网通4G手机","price":95900,"stock":9999,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/4612/28/6223/298257/5ba22d66Ef665222f/d97ed0b25cbe8c6e.jpg!q70.jpg.webp","category":"手机","brand":"vivo","spec":"{\"颜色\": \"红色\", \"版本\": \"8GB+128GB\"}","sold":11212,"commentCount":1231312,"isAD":true,"status":1}]
+16:31:41:889 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] <--- END HTTP (1334-byte body)
+16:31:41:914 DEBUG 25372 --- [http-nio-8085-exec-1] c.hmall.trade.mapper.OrderMapper.insert  : ==>  Preparing: INSERT INTO `order` ( id, total_fee, payment_type, user_id, status ) VALUES ( ?, ?, ?, ?, ? )
+16:31:42:015 DEBUG 25372 --- [http-nio-8085-exec-1] c.hmall.trade.mapper.OrderMapper.insert  : ==> Parameters: 2137466506055888898(Long), 525700(Integer), 3(Integer), 1(Long), 1(Integer)
+16:31:42:098 DEBUG 25372 --- [http-nio-8085-exec-1] c.hmall.trade.mapper.OrderMapper.insert  : <==    Updates: 1
+16:31:42:106 DEBUG 25372 --- [http-nio-8085-exec-1] c.h.t.mapper.OrderDetailMapper.insert    : ==>  Preparing: INSERT INTO order_detail ( order_id, item_id, num, name, spec, price, image ) VALUES ( ?, ?, ?, ?, ?, ?, ? )
+16:31:42:107 DEBUG 25372 --- [http-nio-8085-exec-1] c.h.t.mapper.OrderDetailMapper.insert    : ==> Parameters: 2137466506055888898(Long), 4026319(Long), 1(Integer), TCL 65A950C 65英寸32核人工智能 HDR曲面超薄4K电视金属机身（枪色）(String), {"版本": "65英寸"}(String), 394400(Integer), https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/5269/2/12146/122833/5bd2a509Ed9ba6c1f/6a50f35bfacecbc6.jpg!q70.jpg.webp(String)
+16:31:42:107 DEBUG 25372 --- [http-nio-8085-exec-1] c.h.t.mapper.OrderDetailMapper.insert    : ==> Parameters: 2137466506055888898(Long), 40305713537(Long), 1(Integer), 【官方正品 品牌直营】奥古狮登小白鞋女秋季透气2018新款百搭韩版休闲鞋运动鞋女鞋厚底板鞋女 浅蓝【厚底】 41(String), {"颜色": "金色", "尺码": "41"}(String), 35400(Integer), https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/14147/34/2890/275451/5c225484Ebd346404/e61513be4639ee2e.jpg!q70.jpg.webp(String)
+16:31:42:108 DEBUG 25372 --- [http-nio-8085-exec-1] c.h.t.mapper.OrderDetailMapper.insert    : ==> Parameters: 2137466506055888898(Long), 100000003145(Long), 1(Integer), vivo X23 8GB+128GB 幻夜蓝 水滴屏全面屏 游戏手机 移动联通电信全网通4G手机(String), {"颜色": "红色", "版本": "8GB+128GB"}(String), 95900(Integer), https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/4612/28/6223/298257/5ba22d66Ef665222f/d97ed0b25cbe8c6e.jpg!q70.jpg.webp(String)
+16:31:42:173 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] ---> PUT http://item-service/items/stock/deduct HTTP/1.1
+16:31:42:173 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] Content-Length: 97
+16:31:42:174 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] Content-Type: application/json
+16:31:42:174 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] user-info: 1
+16:31:42:174 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] 
+16:31:42:174 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] [{"itemId":"4026319","num":1},{"itemId":"40305713537","num":1},{"itemId":"100000003145","num":1}]
+16:31:42:174 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] ---> END HTTP (97-byte body)
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] <--- HTTP/1.1 200 (155ms)
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] connection: keep-alive
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] content-length: 0
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] date: Mon, 28 Dec 2026 08:31:42 GMT
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] keep-alive: timeout=60
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] 
+16:31:42:330 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] <--- END HTTP (0-byte body)
+16:31:42:331 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] ---> DELETE http://cart-service/carts?ids=40305713537&ids=4026319&ids=100000003145 HTTP/1.1
+16:31:42:331 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] user-info: 1
+16:31:42:331 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] ---> END HTTP (0-byte body)
+16:31:42:392  INFO 25372 --- [nacos-grpc-client-executor-543] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Receive server push request, request = NotifySubscriberRequest, requestId = 127
+16:31:42:392  INFO 25372 --- [nacos-grpc-client-executor-543] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Ack server push request, request = NotifySubscriberRequest, requestId = 127
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] <--- HTTP/1.1 200 (143ms)
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] connection: keep-alive
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] content-length: 0
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] date: Mon, 28 Dec 2026 08:31:42 GMT
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] keep-alive: timeout=60
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] 
+16:31:42:475 DEBUG 25372 --- [http-nio-8085-exec-1] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] <--- END HTTP (0-byte body)
+16:31:42:482  INFO 25372 --- [http-nio-8085-exec-1] i.seata.tm.api.DefaultGlobalTransaction  : Suspending current transaction, xid = 192.168.100.128:8099:36888305981378561
+16:31:42:483  INFO 25372 --- [http-nio-8085-exec-1] i.seata.tm.api.DefaultGlobalTransaction  : [192.168.100.128:8099:36888305981378561] commit status: Committed
+16:31:42:552  INFO 25372 --- [rpcDispatch_RMROLE_1_1_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36888305981378561,branchId=36888305981378563,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-trade,applicationData={"skipCheckLock":true}
+16:31:42:554  INFO 25372 --- [rpcDispatch_RMROLE_1_1_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36888305981378561 36888305981378563 jdbc:mysql://192.168.100.128:3306/hm-trade {"skipCheckLock":true}
+16:31:42:555  INFO 25372 --- [rpcDispatch_RMROLE_1_1_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+16:31:42:560  INFO 25372 --- [rpcDispatch_RMROLE_1_2_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36888305981378561,branchId=36888305981378565,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-trade,applicationData={"autoCommit":false,"skipCheckLock":true}
+16:31:42:561  INFO 25372 --- [rpcDispatch_RMROLE_1_2_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36888305981378561 36888305981378565 jdbc:mysql://192.168.100.128:3306/hm-trade {"autoCommit":false,"skipCheckLock":true}
+16:31:42:561  INFO 25372 --- [rpcDispatch_RMROLE_1_2_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+16:31:42:596 DEBUG 25372 --- [http-nio-8085-exec-5] c.h.trade.mapper.OrderMapper.selectById  : ==>  Preparing: SELECT id,total_fee,payment_type,user_id,status,create_time,pay_time,consign_time,end_time,close_time,comment_time,update_time FROM `order` WHERE id=?
+16:31:42:596 DEBUG 25372 --- [http-nio-8085-exec-5] c.h.trade.mapper.OrderMapper.selectById  : ==> Parameters: 2137466506055888898(Long)
+16:31:42:603 DEBUG 25372 --- [http-nio-8085-exec-5] c.h.trade.mapper.OrderMapper.selectById  : <==      Total: 1
+16:31:42:892  INFO 25372 --- [nacos-grpc-client-executor-545] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Receive server push request, request = NotifySubscriberRequest, requestId = 128
+16:31:42:892  INFO 25372 --- [nacos-grpc-client-executor-545] com.alibaba.nacos.common.remote.client   : [26b51182-8e91-4029-88d8-83c8437d5ca0] Ack server push request, request = NotifySubscriberRequest, requestId = 128
+16:31:47:573 DEBUG 25372 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.trade.mapper.OrderMapper.updateById  : ==>  Preparing: UPDATE `order` SET status=?, pay_time=? WHERE id=?
+16:31:47:576 DEBUG 25372 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.trade.mapper.OrderMapper.updateById  : ==> Parameters: 2(Integer), 2026-12-28T16:31:47.567755400(LocalDateTime), 2137466506055888898(Long)
+16:31:47:579 DEBUG 25372 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.trade.mapper.OrderMapper.updateById  : <==    Updates: 1
+16:31:47:602 DEBUG 25372 --- [http-nio-8085-exec-6] c.h.trade.mapper.OrderMapper.selectById  : ==>  Preparing: SELECT id,total_fee,payment_type,user_id,status,create_time,pay_time,consign_time,end_time,close_time,comment_time,update_time FROM `order` WHERE id=?
+16:31:47:603 DEBUG 25372 --- [http-nio-8085-exec-6] c.h.trade.mapper.OrderMapper.selectById  : ==> Parameters: 2137466506055888898(Long)
+16:31:47:604 DEBUG 25372 --- [http-nio-8085-exec-6] c.h.trade.mapper.OrderMapper.selectById  : <==      Total: 1
+16:32:36:197  INFO 25372 --- [http-nio-8085-exec-4] i.seata.tm.api.DefaultGlobalTransaction  : Begin new global transaction [192.168.100.128:8099:36888305981378572]
+16:32:36:198 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] ---> GET http://item-service/items?ids=100000003145 HTTP/1.1
+16:32:36:198 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] user-info: 1
+16:32:36:198 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] ---> END HTTP (0-byte body)
+16:32:36:207 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] <--- HTTP/1.1 200 (9ms)
+16:32:36:207 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] connection: keep-alive
+16:32:36:207 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] content-type: application/json
+16:32:36:207 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] date: Mon, 28 Dec 2026 08:32:36 GMT
+16:32:36:207 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] keep-alive: timeout=60
+16:32:36:207 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] transfer-encoding: chunked
+16:32:36:208 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] 
+16:32:36:208 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] [{"id":"100000003145","name":"vivo X23 8GB+128GB 幻夜蓝 水滴屏全面屏 游戏手机 移动联通电信全网通4G手机","price":95900,"stock":9998,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/4612/28/6223/298257/5ba22d66Ef665222f/d97ed0b25cbe8c6e.jpg!q70.jpg.webp","category":"手机","brand":"vivo","spec":"{\"颜色\": \"红色\", \"版本\": \"8GB+128GB\"}","sold":11212,"commentCount":1231312,"isAD":true,"status":1}]
+16:32:36:208 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#queryItemByIds] <--- END HTTP (443-byte body)
+16:32:36:210 DEBUG 25372 --- [http-nio-8085-exec-4] c.hmall.trade.mapper.OrderMapper.insert  : ==>  Preparing: INSERT INTO `order` ( id, total_fee, payment_type, user_id, status ) VALUES ( ?, ?, ?, ?, ? )
+16:32:36:211 DEBUG 25372 --- [http-nio-8085-exec-4] c.hmall.trade.mapper.OrderMapper.insert  : ==> Parameters: 2137466733798207489(Long), 95900(Integer), 3(Integer), 1(Long), 1(Integer)
+16:32:36:223 DEBUG 25372 --- [http-nio-8085-exec-4] c.hmall.trade.mapper.OrderMapper.insert  : <==    Updates: 1
+16:32:36:223 DEBUG 25372 --- [http-nio-8085-exec-4] c.h.t.mapper.OrderDetailMapper.insert    : ==>  Preparing: INSERT INTO order_detail ( order_id, item_id, num, name, spec, price, image ) VALUES ( ?, ?, ?, ?, ?, ?, ? )
+16:32:36:224 DEBUG 25372 --- [http-nio-8085-exec-4] c.h.t.mapper.OrderDetailMapper.insert    : ==> Parameters: 2137466733798207489(Long), 100000003145(Long), 1(Integer), vivo X23 8GB+128GB 幻夜蓝 水滴屏全面屏 游戏手机 移动联通电信全网通4G手机(String), {"颜色": "红色", "版本": "8GB+128GB"}(String), 95900(Integer), https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/4612/28/6223/298257/5ba22d66Ef665222f/d97ed0b25cbe8c6e.jpg!q70.jpg.webp(String)
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] ---> PUT http://item-service/items/stock/deduct HTTP/1.1
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] Content-Length: 35
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] Content-Type: application/json
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] user-info: 1
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] 
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] [{"itemId":"100000003145","num":1}]
+16:32:36:237 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] ---> END HTTP (35-byte body)
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] <--- HTTP/1.1 200 (21ms)
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] connection: keep-alive
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] content-length: 0
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] date: Mon, 28 Dec 2026 08:32:36 GMT
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] keep-alive: timeout=60
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] 
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.ItemClient          : [ItemClient#deductStock] <--- END HTTP (0-byte body)
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] ---> DELETE http://cart-service/carts?ids=100000003145 HTTP/1.1
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] user-info: 1
+16:32:36:259 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] ---> END HTTP (0-byte body)
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] <--- HTTP/1.1 200 (15ms)
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] connection: keep-alive
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] content-length: 0
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] date: Mon, 28 Dec 2026 08:32:36 GMT
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] keep-alive: timeout=60
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] 
+16:32:36:276 DEBUG 25372 --- [http-nio-8085-exec-4] com.hmall.api.client.CartClient          : [CartClient#deleteCartItemByIds] <--- END HTTP (0-byte body)
+16:32:36:282  INFO 25372 --- [http-nio-8085-exec-4] i.seata.tm.api.DefaultGlobalTransaction  : Suspending current transaction, xid = 192.168.100.128:8099:36888305981378572
+16:32:36:283  INFO 25372 --- [http-nio-8085-exec-4] i.seata.tm.api.DefaultGlobalTransaction  : [192.168.100.128:8099:36888305981378572] commit status: Committed
+16:32:36:336 DEBUG 25372 --- [http-nio-8085-exec-3] c.h.trade.mapper.OrderMapper.selectById  : ==>  Preparing: SELECT id,total_fee,payment_type,user_id,status,create_time,pay_time,consign_time,end_time,close_time,comment_time,update_time FROM `order` WHERE id=?
+16:32:36:336 DEBUG 25372 --- [http-nio-8085-exec-3] c.h.trade.mapper.OrderMapper.selectById  : ==> Parameters: 2137466733798207489(Long)
+16:32:36:337 DEBUG 25372 --- [http-nio-8085-exec-3] c.h.trade.mapper.OrderMapper.selectById  : <==      Total: 1
+16:32:36:541  INFO 25372 --- [rpcDispatch_RMROLE_1_3_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36888305981378572,branchId=36888305981378574,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-trade,applicationData={"skipCheckLock":true}
+16:32:36:541  INFO 25372 --- [rpcDispatch_RMROLE_1_3_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36888305981378572 36888305981378574 jdbc:mysql://192.168.100.128:3306/hm-trade {"skipCheckLock":true}
+16:32:36:541  INFO 25372 --- [rpcDispatch_RMROLE_1_3_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+16:32:36:544  INFO 25372 --- [rpcDispatch_RMROLE_1_4_64] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36888305981378572,branchId=36888305981378576,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-trade,applicationData={"autoCommit":false,"skipCheckLock":true}
+16:32:36:544  INFO 25372 --- [rpcDispatch_RMROLE_1_4_64] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36888305981378572 36888305981378576 jdbc:mysql://192.168.100.128:3306/hm-trade {"autoCommit":false,"skipCheckLock":true}
+16:32:36:544  INFO 25372 --- [rpcDispatch_RMROLE_1_4_64] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
+16:32:57:879 DEBUG 25372 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.trade.mapper.OrderMapper.updateById  : ==>  Preparing: UPDATE `order` SET status=?, pay_time=? WHERE id=?
+16:32:57:880 DEBUG 25372 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.trade.mapper.OrderMapper.updateById  : ==> Parameters: 2(Integer), 2026-12-28T16:32:57.878036100(LocalDateTime), 2137466733798207489(Long)
+16:32:57:883 DEBUG 25372 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.trade.mapper.OrderMapper.updateById  : <==    Updates: 1
+16:32:57:924 DEBUG 25372 --- [http-nio-8085-exec-2] c.h.trade.mapper.OrderMapper.selectById  : ==>  Preparing: SELECT id,total_fee,payment_type,user_id,status,create_time,pay_time,consign_time,end_time,close_time,comment_time,update_time FROM `order` WHERE id=?
+16:32:57:924 DEBUG 25372 --- [http-nio-8085-exec-2] c.h.trade.mapper.OrderMapper.selectById  : ==> Parameters: 2137466733798207489(Long)
+16:32:57:925 DEBUG 25372 --- [http-nio-8085-exec-2] c.h.trade.mapper.OrderMapper.selectById  : <==      Total: 1
